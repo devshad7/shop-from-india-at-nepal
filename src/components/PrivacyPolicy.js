@@ -4,7 +4,7 @@ const PrivacyPolicy = () => {
     return (
         <>
             <div className="flex flex-col gap-3 px-7 md:px-16 py-5 max-w-7xl mx-auto">
-                <h1 className="text-2xl">Privacy Policy</h1>
+                <h1 className="text-2xl font-bold">Privacy Policy</h1>
                 <h2><strong>Effective Date:</strong>25 Aug 2024</h2>
                 <h2 className="text-xl font-semibold">Introduction</h2>
                 <p>Welcome to <strong>Buy From India at Nepal, </strong> accessible from <strong>buyfromindiaatnepal.com</strong>. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our Website. Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the Website.</p>

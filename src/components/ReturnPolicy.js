@@ -4,7 +4,7 @@ const ReturnPolicy = () => {
     return (
         <>
             <div className="px-4 py-6 md:px-14 max-w-7xl mx-auto">
-                <h1 className="text-2xl font-bold">Term and Conditions</h1>
+                <h1 className="text-2xl font-bold">Return Policy</h1>
                 <div className="pt-5">
                     <h2 className="text-xl font-semibold">1. Video Recording Requirement</h2>
                     <p className='ml-5 pt-1'>Customers are required to record a clear, continuous video while opening their parcel. This serves as crucial evidence in the event of missing items or other issues.</p>

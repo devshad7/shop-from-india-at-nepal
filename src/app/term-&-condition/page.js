@@ -10,7 +10,7 @@ function page() {
   return (
     <>
       <Navbar />
-      <div className="relative top-16">
+      <div className="relative top-24">
         <TermAndConditions />
       </div>
     </>
